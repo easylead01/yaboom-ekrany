@@ -1,0 +1,9 @@
+/* общие вкладки: задача сверху, варианты внутри задачи */
+.tasks{display:flex;align-items:center;gap:28px;padding:0 40px;background:#1A191D}
+.tasks img{display:block;width:84px;height:auto}
+.tasks div{display:flex;gap:4px}
+.tasks a{display:flex;align-items:center;height:64px;padding:0 16px;border-bottom:3px solid transparent;border-top:3px solid transparent;color:rgba(242,242,243,.7);font:600 15px/1.2 'Unbounded',system-ui,sans-serif;text-decoration:none;white-space:nowrap}
+.tasks a:hover{color:#F2F2F3}
+.tasks a.on{border-bottom-color:#E27B00;color:#F2F2F3}
+.tasks a:focus-visible{outline:2px solid #E27B00;outline-offset:-4px}
+@media(max-width:600px){.tasks{gap:10px;padding:0 12px}.tasks img{width:60px}.tasks a{height:56px;padding:0 10px;font-size:13px}}
